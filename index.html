@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clever Print | Safe, Private Printing Near You</title>
+<meta name="claude:search" content="Marketing landing page for Clever Print, a privacy-first document-printing network in India. Shows a hero, a 3-step upload-compare-print process with phone mockups, a services list, a find-a-shop section, network stats, testimonials, a business plan and a contact section. Orange-and-ink colour scheme matching the fox-and-printer logo, warm cream background, scroll-triggered slide-in animations.">
+<meta name="description" content="Clever Print helps you upload, compare and print documents safely at a nearby shop — no USB drives or WhatsApp transfers. A collaborative, privacy-first printing network across India.">
+<link rel="canonical" href="https://www.cleverprint.in/">
+<meta property="og:title" content="Clever Print | Safe, Private Printing Near You">
+<meta property="og:description" content="Upload your documents, compare nearby print shops and collect with a secure PIN. We build cleverly, you print safely.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#15120F">
+<script>/* only cleverprint.in is indexed; previews get noindex */
+if (!/(^|\.)cleverprint\.in$/.test(location.hostname)) { var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex, nofollow'; document.head.appendChild(m); }</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Clever Print", "url": "https://www.cleverprint.in/", "email": "hello@cleverprint.in", "logo": "https://www.cleverprint.in/assets/logo-transparent.png", "slogan": "We Build Cleverly. You Print Safely.", "description": "Clever Print is a collaborative, privacy-first network of printing stations across India — upload documents, compare nearby shops and print with a secure PIN.", "areaServed": {"@type": "Country", "name": "India"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Geist+Mono:wght@400;500&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<style>
+/* Clever Print palette — pulled from the fox-and-printer logo: ink black, warm cream paper, signature orange, a touch of secure green */
+:root{
+  --cream:#FBF3E9;
+  --cream-hero:#F7E7D2;
+  --leak:#FCF4E9;
+  --paper:#FFFBF5;
+  --ink:#15120F;
+  --ink-2:#1E1912;
+  --ink-3:#2A2217;
+  --orange:#F4791E;
+  --orange-deep:#C85A12;
+  --orange-light:#FFB36B;
+  --green:#2FA84F;
+  --tag:#FCE0BE;
+  --muted:#6E6256;
+  --dim-dark:#5C5247;
+  --mist:#C9B9A6;
+  --hair:rgba(21,18,15,.14);
+  --hair-dark:rgba(251,243,233,.14);
+  --f:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:"Geist Mono",ui-monospace,Menlo,monospace;
+  --g:clamp(20px,3.75vw,72px);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --sp:clamp(56px,5.5vw,88px);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:120px;overflow-x:hidden;width:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--f);font-weight:500;font-size:20px;line-height:1.3;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+ul{margin:0;padding:0;list-style:none}
+.wrap{padding:0 var(--g)}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--ink);color:var(--cream);padding:10px 16px;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--orange-deep);outline-offset:3px}
+[data-theme="dark"] :focus-visible{outline-color:var(--orange)}
+.label{font-family:var(--mono);font-weight:400;font-size:14px;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+[data-theme="dark"] .label{color:var(--mist)}
+.rule{border:0;border-top:1px solid var(--hair);margin:0}
+[data-theme="dark"] .rule{border-color:var(--hair-dark)}
+.muted{color:var(--muted)}
+[data-theme="dark"] .muted{color:var(--mist)}
+
+/* grain */
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:250;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:no-preference){.grain{animation:grain 1s steps(5) infinite}}
+@keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-2%,2%)}40%{transform:translate(2%,-2%)}60%{transform:translate(-1%,-2%)}80%{transform:translate(2%,1%)}}
+
+/* header — flex, so logo/nav/CTA always line up regardless of logo width */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:200;padding:14px var(--g);background:rgba(21,18,15,.72);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);color:var(--cream);border-bottom:1px solid var(--hair-dark);transition:background-color .4s}
+.hdr.small{background:rgba(21,18,15,.92)}
+.hdr .blk{background:var(--cream);color:var(--ink)}
+.hdr .g12{display:flex;align-items:center;gap:clamp(14px,2vw,32px);flex-wrap:nowrap}
+.logo{margin-right:auto;justify-self:start;display:inline-flex;align-items:center;line-height:0}
+.logo img{height:56px;width:auto;object-fit:contain;transition:height .4s var(--ease);filter:brightness(0) invert(1)}
+.hdr.small .logo img{height:42px}
+.nav{order:2;flex:none;display:flex;gap:clamp(18px,2vw,32px)}
+.nav a{font-size:18px;font-weight:600;text-decoration:none;position:relative;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1.5px;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1);transform-origin:left}
+.hdr-cta{order:3;flex:none}
+.hdr .menu-btn{display:none;order:3;flex:none}
+.mobile-menu{position:fixed;inset:0;z-index:190;background:var(--ink);color:var(--cream);padding:120px var(--g) 40px;display:flex;flex-direction:column;justify-content:space-between;visibility:hidden;opacity:0;transition:opacity .4s var(--ease),visibility .4s}
+.mobile-menu.open{visibility:visible;opacity:1}
+.mobile-menu li a{display:block;font-size:clamp(40px,11vw,64px);font-weight:600;letter-spacing:-.045em;line-height:1.14;text-decoration:none}
+.mobile-menu .label{color:var(--mist)}
+body.menu-open .hdr{color:var(--cream)}
+@media (max-width:860px){
+  .nav,.hdr-cta{display:none}
+  .hdr .menu-btn{display:inline-flex}
+  .logo img{height:40px}
+  .hdr.small .logo img{height:34px}
+}
+
+/* blocks (buttons) */
+.blk{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--cream);font:600 19px/1 var(--f);letter-spacing:-.01em;padding:13px 16px 13px 18px;border:0;border-radius:999px;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .4s var(--ease),transform .3s var(--ease);min-height:48px}
+.blk::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--orange);transform:translateY(101%);transition:transform .45s var(--ease)}
+.blk:hover::before,.blk:focus-visible::before{transform:none}
+.blk:hover{color:var(--ink);transform:translateY(-2px)}
+.blk svg{width:15px;height:15px;flex:none;transition:transform .45s var(--ease)}
+.blk:hover svg{transform:translate(2px,-2px) rotate(0deg)}
+[data-theme="dark"] .blk{background:var(--cream);color:var(--ink)}
+.blk.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.blk.ghost:hover{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--orange)}
+.blk.sm{font-size:17px;padding:10px 13px 10px 15px}
+.blk.orange{background:var(--orange);color:#fff}
+.blk.orange::before{background:var(--ink)}
+.blk.orange:hover{color:var(--cream)}
+.tag{display:inline-flex;align-items:center;background:var(--tag);color:var(--orange-deep);font-weight:700;font-size:15px;padding:6px 10px;border-radius:999px;letter-spacing:-.005em}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+section{position:relative}
+[data-theme="dark"]{background:var(--ink);color:var(--cream)}
+.light{background:var(--cream)}
+
+/* scroll-reveal animation */
+[data-reveal]{opacity:0;transition:opacity .9s var(--ease),transform .9s var(--ease);will-change:transform,opacity}
+[data-reveal="left"]{transform:translateX(-56px)}
+[data-reveal="right"]{transform:translateX(56px)}
+[data-reveal="up"]{transform:translateY(42px)}
+[data-reveal="scale"]{transform:scale(.92)}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1!important;transform:none!important;transition:none!important}}
+
+.sec-top{padding-top:clamp(100px,9vw,130px)}
+.sec-h{font-size:clamp(32px,3.6vw,64px);font-weight:600;letter-spacing:-.04em;line-height:1.02;margin:0 0 20px}
+.tag.small{font-size:12px;padding:4px 9px;font-weight:700;letter-spacing:.01em}
+svg.ig{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{background:radial-gradient(120% 70% at 85% 0%,#2A2117 0%,var(--ink) 55%);color:var(--cream);padding:200px 0 0;overflow:hidden}
+.hero .stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-top{position:relative;z-index:3}
+.hero .label{display:flex;align-items:center;gap:12px;color:var(--orange)}
+.hero h1{font-size:clamp(42px,5.6vw,114px);font-weight:700;line-height:.98;letter-spacing:-.05em;margin-top:24px;max-width:15ch}
+.gold{background:linear-gradient(100deg,#FFCB8E 0%,#F4791E 55%,#B5460D 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .gold .w>span{background:linear-gradient(100deg,#FFCB8E 0%,#F4791E 55%,#B5460D 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.blk.gold{background:var(--orange);color:#fff}
+.blk.gold::before{background:var(--cream)}
+.blk.gold:hover{color:var(--ink)}
+.hero-copy{margin-top:clamp(26px,3vw,44px);align-items:end;row-gap:24px}
+.hero-copy .body{grid-column:1/span 6;font-weight:500;color:var(--mist);font-size:clamp(18px,1.4vw,24px);max-width:36ch}
+.hero-copy .btns{grid-column:7/span 6;justify-content:flex-end;flex-wrap:nowrap}
+@media (max-width:1180px){.hero-copy .btns{flex-wrap:wrap}}
+
+/* hero visual — fills the slot right under the hero buttons */
+.hero-visual{position:relative;z-index:2;margin-top:clamp(36px,5vw,70px);display:flex;justify-content:center}
+.hero-visual img{max-width:min(620px,92vw);width:100%;height:auto;filter:drop-shadow(0 40px 70px rgba(0,0,0,.45))}
+.hero-glow{position:absolute;z-index:1;left:50%;top:48%;width:70vw;height:70vw;max-width:900px;max-height:900px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(244,121,30,.28),rgba(244,121,30,0) 70%);pointer-events:none}
+@media (max-width:860px){
+  .hero{padding-top:138px}
+  .hero-copy .body,.hero-copy .btns{grid-column:1/-1}
+  .hero-copy .btns{justify-content:flex-start}
+}
+
+/* marquee */
+.mq{background:var(--ink);color:var(--cream);overflow:hidden;white-space:nowrap;border-top:1px solid var(--hair-dark);border-bottom:1px solid var(--hair-dark);padding:clamp(14px,1.4vw,22px) 0}
+.mq-in{display:inline-flex;transform:skewX(var(--skew,0deg));transition:transform .3s var(--ease)}
+.mq-t{display:inline-flex;align-items:center;gap:clamp(24px,3vw,56px);padding-right:clamp(24px,3vw,56px);font-size:clamp(24px,3.4vw,58px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.mq-t span:nth-child(4n+3){color:transparent;-webkit-text-stroke:1.5px var(--orange)}
+.spark{display:inline-block;width:12px;height:12px;flex:none;background:var(--orange);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)}
+.mq .spark{width:.42em;height:.42em}
+@media (prefers-reduced-motion:no-preference){.mq-in{animation:mq 38s linear infinite}}
+@keyframes mq{to{translate:-50% 0}}
+.mq-static{display:none;margin:0;justify-content:center;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--orange)}
+.mq-static .spark{width:9px;height:9px}
+@media (max-width:860px){.mq-in{display:none}.mq-static{display:flex;flex-wrap:wrap}}
+
+/* How It Works — animated 3-step process with phone mockups */
+.process{padding:var(--sp) 0;background:var(--ink);color:var(--cream);overflow:hidden}
+.process-intro{max-width:62ch;margin-bottom:clamp(40px,5vw,72px)}
+.process-intro p{margin-top:16px;font-size:clamp(18px,1.3vw,22px);color:var(--mist);max-width:56ch}
+.step-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(40px,5vw,72px) 0;border-top:1px solid var(--hair-dark)}
+.step-row:first-of-type{border-top:0}
+.step-row.r-reverse .step-media{order:2}
+.step-row.r-reverse .step-copy{order:1}
+.step-media{display:flex;justify-content:center}
+.step-media img{max-width:300px;width:85%;height:auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+.step-copy .idx{font-family:var(--mono);font-size:14px;color:var(--orange);letter-spacing:.04em}
+.step-copy h3{margin-top:14px;font-size:clamp(30px,3vw,52px);letter-spacing:-.04em;line-height:1.05}
+.step-copy p{margin-top:16px;font-size:clamp(18px,1.3vw,23px);color:var(--mist);line-height:1.35;max-width:36ch}
+@media (max-width:860px){
+  .step-row,.step-row.r-reverse{grid-template-columns:1fr}
+  .step-row .step-media,.step-row.r-reverse .step-media{order:1}
+  .step-row .step-copy,.step-row.r-reverse .step-copy{order:2}
+}
+
+/* our services */
+.our-svc{padding:var(--sp) 0}
+.svc-intro{max-width:62ch;margin-bottom:clamp(30px,3vw,48px)}
+.svc-intro p{margin-top:14px;color:var(--muted);font-size:clamp(17px,1.2vw,20px);max-width:58ch}
+.svc-list5{border-top:1px solid var(--hair)}
+.svc-list5 a{display:grid;grid-template-columns:64px 1fr 20px;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid var(--hair);text-decoration:none;color:var(--ink);transition:color .3s,padding-left .4s var(--ease)}
+.svc-list5 .sn{font-family:var(--mono);font-size:14px;color:var(--orange-deep)}
+.svc-list5 .st{font-size:clamp(20px,1.8vw,32px);font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.svc-list5 .tag{margin-left:12px;vertical-align:middle}
+.svc-list5 svg{width:18px;height:18px}
+.svc-list5 a:hover{color:var(--orange-deep);padding-left:8px}
+@media (max-width:620px){.svc-list5 a{grid-template-columns:40px 1fr 16px;padding:16px 0}.svc-list5 .st{font-size:18px}.svc-list5 .tag{display:table;margin:6px 0 0}}
+
+/* find a shop */
+.find-shop{padding:var(--sp) 0;background:var(--cream-hero)}
+.find-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,70px);align-items:center}
+.find-media{display:flex;justify-content:center}
+.find-media img{max-width:320px;width:90%;filter:drop-shadow(0 30px 55px rgba(21,18,15,.25))}
+.find-copy p{margin-top:16px;color:var(--muted);font-size:clamp(18px,1.3vw,22px);max-width:46ch}
+.find-copy .tags{margin-top:22px}
+@media (max-width:1000px){.find-grid{grid-template-columns:1fr}.find-media{order:-1}}
+
+/* animated in-app demo cards — coded UI mockups, not screenshots */
+.demo-card{width:100%;max-width:320px;background:var(--paper);color:var(--ink);border-radius:22px;padding:22px 22px 26px;box-shadow:0 30px 60px rgba(0,0,0,.4);position:relative;overflow:hidden}
+.dc-head{display:flex;align-items:center;gap:7px;margin-bottom:18px}
+.dc-dot{width:7px;height:7px;border-radius:50%;background:var(--hair)}
+.dc-title{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dc-label{font-weight:700;font-size:16px;margin:0 0 14px;letter-spacing:-.01em}
+
+.dc-drop{border:1.5px dashed rgba(110,98,86,.35);border-radius:14px;padding:20px 14px;text-align:center;color:var(--muted);margin-bottom:16px}
+.dc-cloud-ico{width:30px;height:30px;color:var(--orange-deep);margin:0 auto 8px}
+.dc-drop p{font-size:13px;margin:0}
+.dc-arrow{opacity:0;transform:translateY(6px)}
+[data-reveal].in .dc-arrow{animation:dcArrow 1.6s .4s ease-in-out infinite}
+@keyframes dcArrow{0%,100%{opacity:0;transform:translateY(6px)}50%{opacity:1;transform:translateY(-2px)}}
+.dc-file{display:flex;align-items:center;gap:10px;background:var(--cream);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600;opacity:0;transform:translateY(8px)}
+[data-reveal].in .dc-file{animation:dcIn .6s .5s var(--ease) forwards}
+@keyframes dcIn{to{opacity:1;transform:none}}
+.dc-file-tag{background:var(--tag);color:var(--orange-deep);font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px}
+.dc-file-name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc-file-check{width:16px;height:16px;color:var(--green);flex:none;opacity:0;transform:scale(.5)}
+[data-reveal].in .dc-file-check{animation:dcPop .45s 1.05s var(--ease) forwards}
+@keyframes dcPop{to{opacity:1;transform:none}}
+.dc-track{margin-top:14px;height:6px;border-radius:999px;background:var(--hair);overflow:hidden}
+.dc-fill{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--orange),var(--orange-deep))}
+[data-reveal].in .dc-fill{animation:dcFill 1.3s 1.2s var(--ease) forwards}
+@keyframes dcFill{to{width:78%}}
+
+.dc-shop-list{display:grid;gap:10px;margin:0 0 14px;padding:0}
+.dc-shop{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;background:var(--cream);border-radius:10px;padding:10px 12px;font-size:14px;opacity:0;transform:translateX(16px)}
+[data-reveal].in .dc-shop{animation:dcSlide .55s var(--ease) forwards}
+[data-reveal].in .dc-shop:nth-child(1){animation-delay:.3s}
+[data-reveal].in .dc-shop:nth-child(2){animation-delay:.48s}
+[data-reveal].in .dc-shop:nth-child(3){animation-delay:.66s}
+@keyframes dcSlide{to{opacity:1;transform:none}}
+.dc-shop-status{font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:4px 7px;border-radius:999px;background:var(--hair);color:var(--muted);white-space:nowrap}
+.dc-shop-status.ready{background:rgba(47,168,79,.15);color:var(--green)}
+.dc-shop-status.busy{background:rgba(110,98,86,.14);color:var(--muted)}
+.dc-shop-name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc-shop-price{font-weight:700;font-family:var(--mono);font-size:13px}
+.dc-shop-price.best{color:var(--orange-deep)}
+.dc-best-badge{display:inline-block;font-size:12px;font-weight:700;color:var(--green);background:rgba(47,168,79,.12);padding:6px 10px;border-radius:999px;opacity:0;transform:translateY(6px)}
+[data-reveal].in .dc-best-badge{animation:dcIn .5s .95s var(--ease) forwards}
+
+.dc-check-wrap{display:flex;justify-content:center;margin:6px 0 14px}
+.dc-check-svg{width:68px;height:68px;color:var(--green)}
+.dc-circle{stroke-dasharray:146;stroke-dashoffset:146}
+[data-reveal].in .dc-circle{animation:dcDraw .7s .25s var(--ease) forwards}
+.dc-tick{stroke-dasharray:34;stroke-dashoffset:34}
+[data-reveal].in .dc-tick{animation:dcDraw .45s .85s var(--ease) forwards}
+@keyframes dcDraw{to{stroke-dashoffset:0}}
+.dc-ready-title{text-align:center;font-size:20px;font-weight:700;margin-bottom:16px;opacity:0;transform:translateY(8px)}
+[data-reveal].in .dc-ready-title{animation:dcIn .55s 1.15s var(--ease) forwards}
+.dc-codes{display:flex;gap:12px}
+.dc-codes>div{flex:1;background:var(--cream);border-radius:10px;padding:10px 12px;opacity:0;transform:translateY(8px)}
+[data-reveal].in .dc-codes>div{animation:dcIn .55s var(--ease) forwards}
+[data-reveal].in .dc-codes>div:nth-child(1){animation-delay:1.3s}
+[data-reveal].in .dc-codes>div:nth-child(2){animation-delay:1.45s}
+.dc-code-lbl{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.dc-code-val{font-family:var(--mono);font-weight:700;font-size:15px}
+
+.dc-pin-search{display:flex;align-items:center;gap:8px;background:var(--cream);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600;margin-bottom:16px}
+.dc-pin-ico{width:18px;height:18px;color:var(--orange-deep);flex:none}
+.dc-map{position:relative;height:150px;border-radius:14px;overflow:hidden;margin-bottom:12px;
+  background:radial-gradient(circle at 30% 30%,rgba(244,121,30,.12),transparent 60%),
+  repeating-linear-gradient(0deg,var(--hair) 0 1px,transparent 1px 26px),
+  repeating-linear-gradient(90deg,var(--hair) 0 1px,transparent 1px 26px),
+  var(--cream-hero)}
+.dc-map-pin{position:absolute;width:14px;height:14px;border-radius:50% 50% 50% 0;background:var(--muted);transform:rotate(-45deg) scale(0);opacity:0}
+.dc-map-pin.active{background:var(--green)}
+.dc-map-pin.p1{left:22%;top:58%}
+.dc-map-pin.p2{left:58%;top:26%}
+.dc-map-pin.p3{left:74%;top:60%}
+[data-reveal].in .dc-map-pin{animation:dcDrop .5s var(--ease) forwards}
+[data-reveal].in .dc-map-pin.p1{animation-delay:.3s}
+[data-reveal].in .dc-map-pin.p2{animation-delay:.48s}
+[data-reveal].in .dc-map-pin.active{animation:dcDrop .5s .66s var(--ease) forwards,dcPulse 1.8s 1.3s ease-in-out infinite}
+@keyframes dcDrop{to{opacity:1;transform:rotate(-45deg) scale(1)}}
+@keyframes dcPulse{0%,100%{box-shadow:0 0 0 0 rgba(47,168,79,.4)}50%{box-shadow:0 0 0 8px rgba(47,168,79,0)}}
+.dc-map-note{font-size:13px;color:var(--muted);margin:0}
+@media (max-width:860px){.demo-card{max-width:280px;padding:18px 18px 22px}}
+
+/* network stats */
+.stats-sec{padding:var(--sp) 0;background:var(--ink);color:var(--cream)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid var(--hair-dark);padding-top:clamp(28px,3vw,48px)}
+.stats-grid .n{font-size:clamp(48px,5.6vw,96px);font-weight:700;letter-spacing:-.05em;line-height:.9;background:linear-gradient(100deg,#FFCB8E 0%,#F4791E 55%,#B5460D 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats-grid .lbl{margin-top:10px;font-size:clamp(15px,1.1vw,18px);color:var(--mist)}
+@media (max-width:860px){.stats-grid{grid-template-columns:1fr 1fr;row-gap:36px}}
+
+/* for businesses */
+.biz{padding:var(--sp) 0;background:var(--cream)}
+.biz .g12{align-items:center;row-gap:28px}
+.biz-copy{grid-column:1/span 7}
+.biz-copy .sec-h{margin-bottom:18px}
+.biz-copy p{font-size:clamp(18px,1.3vw,22px);color:var(--muted);max-width:50ch}
+.biz-list{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px}
+.biz-list li{font-weight:600;font-size:17px;display:flex;align-items:center;gap:8px}
+.biz-list li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange-deep)}
+.biz-card{grid-column:9/span 4;background:#fff;padding:clamp(26px,2.6vw,38px);border-radius:20px;border-top:4px solid var(--orange);box-shadow:0 30px 60px rgba(21,18,15,.08)}
+.biz-card .tag.small{margin-bottom:14px}
+.biz-card .price{font-size:clamp(40px,4vw,56px);font-weight:700;letter-spacing:-.05em}
+.biz-card .per{font-size:16px;color:var(--muted);font-weight:500}
+.biz-card p.note{margin-top:8px;color:var(--muted);font-size:15px}
+.biz-card .blk{margin-top:22px}
+@media (max-width:1000px){.biz-copy,.biz-card{grid-column:1/-1}}
+
+/* testimonials ticker */
+.tq{background:var(--cream-hero);color:var(--ink);overflow:hidden;padding:clamp(22px,2.4vw,36px) 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tq-in{display:flex;width:max-content}
+.tq-t{display:flex;align-items:center;margin:0;padding:0;list-style:none}
+.tq-t li{display:flex;align-items:baseline;gap:.15em;white-space:nowrap;font-size:clamp(17px,1.5vw,22px);font-weight:500;letter-spacing:0;line-height:1.4;padding-right:clamp(40px,4vw,72px);position:relative}
+.tq-t li::after{content:"";position:absolute;right:calc(clamp(40px,4vw,72px)/2 - 3px);top:50%;width:6px;height:6px;background:var(--orange);transform:translateY(-50%) rotate(45deg)}
+.tq-mark{color:var(--orange);font-weight:700}
+.tq-who{margin-left:.5em;font-size:.82em;font-weight:500;opacity:.7}
+@media (prefers-reduced-motion:no-preference){
+  .tq-in{animation:tq 110s linear infinite}
+  .tq:hover .tq-in,.tq:focus-within .tq-in{animation-play-state:paused}
+}
+@keyframes tq{to{transform:translateX(-50%)}}
+@media (max-width:860px){.tq-in{animation-duration:85s}}
+
+/* contact invitation */
+.contact{padding:var(--sp) 0;overflow:hidden;background:var(--ink);color:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,80px);align-items:center}
+.contact-photo{margin:0;display:flex;align-items:center;justify-content:center}
+.contact-photo img{display:block;width:70%;max-width:320px;height:auto;filter:drop-shadow(0 30px 55px rgba(0,0,0,.5))}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr}.contact-photo{order:1}.contact-text{order:2}}
+.contact .copy{display:grid;gap:22px;justify-items:start;max-width:640px}
+.contact .copy p{font-size:clamp(18px,1.4vw,22px);line-height:1.3;color:var(--mist)}
+.mail{font-family:var(--mono);font-size:15px;text-transform:uppercase;color:var(--mist)}
+.mail a{color:var(--cream);text-transform:none;text-decoration:none;border-bottom:1px solid var(--orange);word-break:break-all}
+
+/* footer */
+.ftr{background:var(--cream);padding:clamp(48px,5vw,72px) 0 24px;overflow:hidden}
+.ftr .cols{row-gap:28px}
+.ftr .c1{grid-column:1/span 5}.ftr .c2{grid-column:7/span 2}.ftr .c3{grid-column:9/span 4}
+.ftr .label{display:block;margin-bottom:clamp(36px,3.5vw,64px)}
+.f-name{font-size:clamp(26px,2.2vw,40px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.f-tag{margin-top:12px;font-weight:600;color:var(--orange-deep)}
+.f-desc{margin-top:16px;color:var(--muted);max-width:36ch}
+.f-nav{display:grid;gap:8px}
+.f-nav a{font-size:18px;font-weight:600;text-decoration:none}
+.f-nav a:hover,.f-links a:hover{color:var(--orange-deep)}
+.f-links{display:grid;gap:8px}
+.f-links a{display:inline-flex;align-items:center;gap:8px;font-size:clamp(16px,1.2vw,19px);text-decoration:none;font-weight:600;letter-spacing:-.02em;word-break:break-word}
+.ftr .legal{margin-bottom:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:clamp(32px,3vw,48px);padding-top:22px;border-top:1px solid var(--hair)}
+.vq-credit{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600}
+.vq-credit img{width:26px;height:26px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px var(--orange)}
+.vq-credit:hover{color:var(--orange-deep)}
+@media (max-width:860px){
+  .ftr{padding:28px 0 16px}
+  .ftr .c1,.ftr .c2,.ftr .c3{grid-column:1/-1}
+  .ftr .cols{row-gap:12px}
+  .ftr .f-tag{margin-top:4px}
+  .ftr .f-desc{margin-top:6px}
+  .ftr .f-nav{display:flex;flex-wrap:wrap;gap:0 20px;margin:0;padding:0}
+  .ftr .f-nav a,.ftr .f-links a{min-height:44px}
+  .ftr .legal{margin-top:8px;flex-direction:column;align-items:flex-start}
+  .ftr .f-name{font-size:18px}
+  .ftr .f-tag,.ftr .f-desc{font-size:15px;line-height:1.45}
+  .ftr .f-links{display:flex;flex-wrap:wrap;gap:0 20px}
+}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+@media print{.hdr,.grain,.dots{display:none!important}}
+
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.18em .04em .22em;margin:-.18em -.04em -.22em}
+.split.done .w{overflow:visible}
+.w>span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .split .w>span{animation:up 1.1s var(--ease) both;animation-delay:calc(.15s + var(--i)*.045s)}
+  .fade{animation:fade 1.1s var(--ease) both;animation-delay:var(--d,.6s)}
+}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  h1,h2,h3,h4,.big,.sec-h,.hero h1 .w>span,.mq-t,.f-name{letter-spacing:0!important;word-spacing:.04em}
+  h1{line-height:1.1!important}
+  h2,h3,.sec-h{line-height:1.18!important}
+  p,li,dd,summary{letter-spacing:.003em}
+}
+.blk{min-height:44px}
+</style>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="hdr">
+  <div class="g12">
+    <a class="logo" href="#top" aria-label="Clever Print home"><img src="assets/logo-transparent.png" alt="Clever Print" width="1456" height="432"></a>
+    <nav class="nav" aria-label="Main"><a href="#top" aria-current="page">Home</a><a href="#how">How It Works</a><a href="#services">Services</a><a href="#shops">Find a Shop</a></nav>
+    <a class="blk hdr-cta" href="#get-started">Upload Documents <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+    <button class="blk menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span>Menu</span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" inert>
+  <ul><li><a href="#top">Home</a></li><li><a href="#how">How It Works</a></li><li><a href="#services">Services</a></li><li><a href="#shops">Find a Shop</a></li><li><a href="#get-started">Contact</a></li></ul>
+  <p class="label"><a href="mailto:hello@cleverprint.in">hello@cleverprint.in</a></p>
+</div>
+<main id="main">
+
+<section class="hero" data-theme="dark" id="top" aria-labelledby="h1">
+  <canvas class="stars" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-top">
+    <p class="label fade" style="--d:.5s">Privacy-First Printing Network</p>
+    <h1 id="h1" data-split>We Build Cleverly. <span class="gold">You Print Safely.</span></h1>
+    <div class="g12 hero-copy">
+      <p class="body fade" style="--d:.8s">Upload your documents, choose your print settings and send the job directly to a participating printing station. No USB drives or WhatsApp transfers needed.</p>
+      <div class="btns fade" style="--d:.95s"><a class="blk gold" href="#get-started">Upload Documents <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><a class="blk ghost" href="#services">Explore our services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+    </div>
+    <div class="hero-visual" data-reveal="scale"><img src="assets/hero-visual.png" alt="Print Link card showing privacy-in-mind and ready-to-print status" width="1319" height="1080" loading="eager"></div>
+  </div>
+</section>
+<div class="mq" aria-hidden="true"><div class="mq-in"><div class="mq-t"><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i></div><div class="mq-t"><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i><span>Thoughtful Technology</span><i class="spark"></i><span>Simpler Printing</span><i class="spark"></i><span>Greater Peace of Mind</span><i class="spark"></i></div></div><p class="mq-static">Thoughtful Technology <i class="spark"></i> Simpler Printing <i class="spark"></i> Greater Peace of Mind</p></div>
+
+<section class="process" id="how" aria-labelledby="ap-t">
+  <div class="wrap">
+    <div class="process-intro">
+      <p class="label" data-reveal="up">Three Steps · One Collaborative Network</p>
+      <h2 class="sec-h" id="ap-t" data-reveal="up">Printing, Made Simple.</h2>
+      <p data-reveal="up">Clever Print connects your phone to a live network of nearby printing stations working together — upload once, and the shop that's ready picks it up.</p>
+    </div>
+
+    <div class="step-row">
+      <div class="step-media" data-reveal="left">
+        <div class="demo-card" role="img" aria-label="App preview: uploading a document, with the file validating and a progress bar filling">
+          <div class="dc-head"><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-title">Clever Print</span></div>
+          <p class="dc-label">Upload &amp; review</p>
+          <div class="dc-drop">
+            <svg class="dc-cloud-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M15 33h19a7.5 7.5 0 0 0 1-14.9A10.5 10.5 0 0 0 15 21a6.5 6.5 0 0 0 0 12z" fill="none" stroke="currentColor" stroke-width="2"/><path class="dc-arrow" d="M24 27V15m0 0-5 5m5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p>Drop files, or tap to upload</p>
+          </div>
+          <div class="dc-file"><span class="dc-file-tag">PDF</span><span class="dc-file-name">Aadhaar_Card.pdf</span><svg class="dc-file-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10l4 4 8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="dc-track"><span class="dc-fill"></span></div>
+        </div>
+      </div>
+      <div class="step-copy" data-reveal="right">
+        <span class="idx">01 / 03</span>
+        <h3>Upload &amp; Review</h3>
+        <p>Choose up to five files, review your print settings and create your print job — PDF recommended, 10 MB limit per file.</p>
+      </div>
+    </div>
+
+    <div class="step-row r-reverse">
+      <div class="step-media" data-reveal="right">
+        <div class="demo-card" role="img" aria-label="App preview: three nearby print shops with live status and prices, the cheapest ready shop highlighted">
+          <div class="dc-head"><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-title">Clever Print</span></div>
+          <p class="dc-label">Compare prices nearby</p>
+          <ul class="dc-shop-list">
+            <li class="dc-shop"><span class="dc-shop-status ready">Ready</span><span class="dc-shop-name">Gill Print &amp; Photostat</span><span class="dc-shop-price best">₹24</span></li>
+            <li class="dc-shop"><span class="dc-shop-status busy">Busy</span><span class="dc-shop-name">Khalsa Document Centre</span><span class="dc-shop-price">₹28</span></li>
+            <li class="dc-shop"><span class="dc-shop-status ready">Ready</span><span class="dc-shop-name">Malwa Digital Prints</span><span class="dc-shop-price">₹32</span></li>
+          </ul>
+          <span class="dc-best-badge">Best price · Ready now</span>
+        </div>
+      </div>
+      <div class="step-copy" data-reveal="left">
+        <span class="idx">02 / 03</span>
+        <h3>Find a Local Shop</h3>
+        <p>Enter your six-digit Indian PIN code, compare each shop's estimated printing charges for the same settings, and choose a shop that's ready — part of the same collaborative network.</p>
+      </div>
+    </div>
+
+    <div class="step-row">
+      <div class="step-media" data-reveal="left">
+        <div class="demo-card" role="img" aria-label="App preview: job sent confirmation with a drawn checkmark, Job Code and private PIN">
+          <div class="dc-head"><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-title">Clever Print</span></div>
+          <div class="dc-check-wrap"><svg class="dc-check-svg" viewBox="0 0 52 52" aria-hidden="true"><circle class="dc-circle" cx="26" cy="26" r="23" fill="none" stroke="currentColor" stroke-width="2"/><path class="dc-tick" d="M15 27l7 7 15-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <p class="dc-ready-title">Job sent!</p>
+          <div class="dc-codes"><div><span class="dc-code-lbl">Job Code</span><span class="dc-code-val">CP-7421</span></div><div><span class="dc-code-lbl">Private PIN</span><span class="dc-code-val">••••••</span></div></div>
+        </div>
+      </div>
+      <div class="step-copy" data-reveal="right">
+        <span class="idx">03 / 03</span>
+        <h3>You're Ready to Print</h3>
+        <p>Send the job and save your confirmation. Bring your Job Code and separate six-digit private PIN to your chosen printing station, then pay at the counter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="our-svc light" id="services" aria-labelledby="os-t">
+  <div class="wrap">
+    <div class="svc-intro">
+      <p class="label" data-reveal="up">Clever Print Network</p>
+      <h2 class="sec-h" id="os-t" data-reveal="up">Everyday Services, Right Around You</h2>
+      <p data-reveal="up">From government paperwork and job applications to passport photos and business printing — every service runs through the same collaborative network of approved local shops and professionals.</p>
+    </div>
+    <ul class="svc-list5">
+      <li data-reveal="up"><a href="#get-started"><span class="sn">01</span><span class="st">Government Documents</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      <li data-reveal="up"><a href="#get-started"><span class="sn">02</span><span class="st">Jobs &amp; Applications</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      <li data-reveal="up"><a href="#get-started"><span class="sn">03</span><span class="st">Passport Services<span class="tag small">Photos &amp; Application Assistance</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      <li data-reveal="up"><a href="#get-started"><span class="sn">04</span><span class="st">PAN &amp; Aadhaar Assistance</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      <li data-reveal="up"><a href="#get-started"><span class="sn">05</span><span class="st">Design &amp; Business Printing<span class="tag small">ID Cards &amp; Lamination</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+    </ul>
+    <p class="muted" style="margin-top:22px;font-size:16px">Services and prices are provided by independently approved local businesses.</p>
+  </div>
+</section>
+
+<section class="find-shop" id="shops" aria-labelledby="fs-t">
+  <div class="wrap find-grid">
+    <div class="find-copy" data-reveal="left">
+      <p class="label">Shop Finder</p>
+      <h2 class="sec-h" id="fs-t">Find the Right Shop Near You.</h2>
+      <p>Search with your six-digit Indian PIN code, or use your location to discover nearby participating businesses. Every printer on Clever Print is part of one collaborative network, so prices and availability are always live.</p>
+      <div class="tags">
+        <span class="tag">Instant price comparison</span>
+        <span class="tag">Live availability</span>
+        <span class="tag">Secure Job Code + PIN</span>
+      </div>
+      <div class="btns" style="margin-top:24px"><a class="blk" href="#get-started">Find Shops <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+    </div>
+    <div class="find-media" data-reveal="right">
+      <div class="demo-card" role="img" aria-label="App preview: searching by PIN code, with three nearby shop pins dropping onto a live map">
+        <div class="dc-head"><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-title">Clever Print</span></div>
+        <div class="dc-pin-search"><svg class="dc-pin-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.4" fill="currentColor"/></svg><span>141001 · Ludhiana, Punjab</span></div>
+        <div class="dc-map" aria-hidden="true"><span class="dc-map-pin p1"></span><span class="dc-map-pin p2"></span><span class="dc-map-pin p3 active"></span></div>
+        <p class="dc-map-note">3 shops found nearby · live availability</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-sec" aria-labelledby="st-t">
+  <canvas class="stars" aria-hidden="true"></canvas>
+  <div class="wrap" style="position:relative;z-index:2">
+    <p class="label" style="margin-bottom:14px;color:var(--orange)" data-reveal="up">The Network Is Growing</p>
+    <h2 class="sec-h" id="st-t" data-reveal="up">Real Progress, Growing Together.</h2>
+    <div class="stats-grid">
+      <div data-reveal="up"><p class="n">43+</p><p class="lbl">Shops Onboarded</p></div>
+      <div data-reveal="up"><p class="n">1,278+</p><p class="lbl">Documents Printed</p></div>
+      <div data-reveal="up"><p class="n">7+</p><p class="lbl">Cities Reached Across India</p></div>
+      <div data-reveal="up"><p class="n">25+</p><p class="lbl">Services Available</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tq" aria-label="What customers say">
+  <h2 class="sr-only">What customers say</h2>
+  <div class="tq-in">
+    <ul class="tq-t">
+      <li><span class="tq-mark" aria-hidden="true">“</span>Being an NRI, I always worried about sharing my personal documents back home for printing. The prices are reasonable, and I don't even have to create an account.<span class="tq-who">— NRI customer</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>Clever Print has taken a lot of pressure off my daily operations — I worry less about malicious files entering my computers.<span class="tq-who">— Printing business owner</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>Customers arrive knowing our services and prices. The automatic token system helps me manage customer traffic much more efficiently.<span class="tq-who">— Local service owner</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>I used to spend so much time waiting at print shops, especially during exams. Now I just upload, choose a shop and collect.<span class="tq-who">— College student</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>I never liked sending my bank statements to random WhatsApp numbers. Having control over when my documents can be printed gives me real peace of mind.<span class="tq-who">— Working professional</span></li>
+    </ul>
+    <ul class="tq-t" aria-hidden="true">
+      <li><span class="tq-mark" aria-hidden="true">“</span>Being an NRI, I always worried about sharing my personal documents back home for printing. The prices are reasonable, and I don't even have to create an account.<span class="tq-who">— NRI customer</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>Clever Print has taken a lot of pressure off my daily operations — I worry less about malicious files entering my computers.<span class="tq-who">— Printing business owner</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>Customers arrive knowing our services and prices. The automatic token system helps me manage customer traffic much more efficiently.<span class="tq-who">— Local service owner</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>I used to spend so much time waiting at print shops, especially during exams. Now I just upload, choose a shop and collect.<span class="tq-who">— College student</span></li>
+      <li><span class="tq-mark" aria-hidden="true">“</span>I never liked sending my bank statements to random WhatsApp numbers. Having control over when my documents can be printed gives me real peace of mind.<span class="tq-who">— Working professional</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="biz" aria-labelledby="biz-t">
+  <div class="wrap g12">
+    <div class="biz-copy" data-reveal="left">
+      <p class="label" style="margin-bottom:14px">For Local Businesses</p>
+      <h2 class="sec-h" id="biz-t">Your Business Has More Potential.</h2>
+      <p>Get discovered by local customers. Organise orders, protect documents and make every busy day easier. Your printing charges stay yours — zero commission.</p>
+      <ul class="biz-list">
+        <li>Free local business listing</li>
+        <li>Zero commission on print charges</li>
+        <li>Smart tools for busy counters</li>
+      </ul>
+      <div class="btns" style="margin-top:26px"><a class="blk" href="#get-started">Create Your Business Account <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+    </div>
+    <div class="biz-card" data-reveal="right">
+      <span class="tag small">Recommended for small businesses</span>
+      <p class="price">₹0<span class="per"> / month</span></p>
+      <p class="note">Free forever — no monthly subscription. Up to 1 registered printer, your own business dashboard, full control over your own pricing and 0% commission on printing charges.</p>
+      <a class="blk sm orange" href="#get-started">Get Started Free <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="get-started" data-theme="dark" aria-labelledby="ct-t">
+  <div class="wrap contact-grid">
+    <div class="contact-text" data-reveal="left">
+      <h2 class="sec-h" id="ct-t">Ready to Print Something Important?</h2>
+      <div class="copy">
+        <p>Upload your documents, review your preferences and find the right way to print nearby. Your documents matter — we make their journey simpler.</p>
+        <a class="blk gold" href="#get-started">Upload Documents <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <p class="mail">Or email us directly: <a href="mailto:hello@cleverprint.in">hello@cleverprint.in</a></p>
+      </div>
+    </div>
+    <figure class="contact-photo" data-reveal="right">
+      <div class="demo-card" role="img" aria-label="App preview: job sent confirmation with Job Code and private PIN">
+        <div class="dc-head"><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-dot"></span><span class="dc-title">Clever Print</span></div>
+        <div class="dc-check-wrap"><svg class="dc-check-svg" viewBox="0 0 52 52" aria-hidden="true"><circle class="dc-circle" cx="26" cy="26" r="23" fill="none" stroke="currentColor" stroke-width="2"/><path class="dc-tick" d="M15 27l7 7 15-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <p class="dc-ready-title">Job sent!</p>
+        <div class="dc-codes"><div><span class="dc-code-lbl">Job Code</span><span class="dc-code-val">CP-9053</span></div><div><span class="dc-code-lbl">Private PIN</span><span class="dc-code-val">••••••</span></div></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="g12 cols">
+      <div class="c1">
+        <p class="f-name">Clever Print</p>
+        <p class="f-tag">We Build Cleverly. You Print Safely.</p>
+        <p class="f-desc">Thoughtful technology, simpler printing and greater peace of mind — a collaborative, privacy-first document printing network across India.</p>
+      </div>
+      <nav class="c2" aria-label="Footer">
+        <ul class="f-nav"><li><a href="#top">Home</a></li><li><a href="#how">How It Works</a></li><li><a href="#services">Services</a></li><li><a href="#shops">Find a Shop</a></li></ul>
+      </nav>
+      <div class="c3">
+        <ul class="f-links">
+          <li><a href="mailto:hello@cleverprint.in">hello@cleverprint.in</a></li>
+          <li><a href="#get-started">Help &amp; Support</a></li>
+          <li><a href="#get-started">Privacy Policy</a></li>
+          <li><a href="#get-started">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal label">
+      <span>&copy; <span data-year>2026</span> Clever Print. All rights reserved.</span>
+      <a class="vq-credit" href="https://www.instagram.com/buildwithakashhans/" target="_blank" rel="noopener noreferrer">
+        <img src="assets/vainqueur-seal.jpg" alt="Vainqueur Agency" width="26" height="26" loading="lazy">
+        Developed by Vainqueur Agency
+      </a>
+    </p>
+  </div>
+</footer>
+<script>
+
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('[data-year]').forEach(function(el){ el.textContent = String(new Date().getFullYear()); });
+
+  var hdr = document.querySelector('.hdr');
+  var themed = Array.prototype.slice.call(document.querySelectorAll('[data-theme]'));
+  var darkCount = 0;
+  function headerTheme(){ if (hdr) hdr.classList.toggle('on-dark', darkCount > 0); }
+  if (hdr && 'IntersectionObserver' in window){
+    var themeIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting && e.target.getAttribute('data-theme') === 'dark') darkCount += (e.target.__wasDark ? 0 : 1), e.target.__wasDark = true;
+        else if (!e.isIntersecting && e.target.__wasDark){ darkCount = Math.max(0, darkCount - 1); e.target.__wasDark = false; }
+      });
+      headerTheme();
+    }, { rootMargin: '-46px 0px -92% 0px', threshold: 0 });
+    themed.forEach(function(el){ themeIO.observe(el); });
+  }
+
+  document.querySelectorAll('[data-split],[data-splitv]').forEach(function(el){
+    var i = 0;
+    (function walk(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if (n.nodeType === 3){
+          var f = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(part){
+            if (!part) return;
+            if (/^\s+$/.test(part)){ f.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            var s = document.createElement('span'); s.textContent = part; s.style.setProperty('--i', i++);
+            w.appendChild(s); f.appendChild(w);
+          });
+          n.parentNode.replaceChild(f, n);
+        } else if (n.nodeType === 1) walk(n);
+      });
+    })(el);
+    el.classList.add(el.hasAttribute('data-splitv') ? 'splitv' : 'split');
+    if (!el.hasAttribute('data-splitv')) setTimeout(function(){ el.classList.add('done'); }, reduce ? 0 : 2200);
+  });
+
+  /* scroll-triggered reveal: elements slide in from left/right/up/scale */
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if (reduce || !('IntersectionObserver' in window)){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){
+          var el = e.target, delay = (parseInt(el.dataset.i || 0, 10)) * 70;
+          setTimeout(function(){ el.classList.add('in'); }, delay);
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: .18, rootMargin: '0px 0px -8% 0px' });
+    var groupIdx = {};
+    revealEls.forEach(function(el){
+      var p = el.parentElement, key = p ? p.className : 'x';
+      groupIdx[key] = (groupIdx[key] || 0);
+      el.dataset.i = groupIdx[key]++;
+      io.observe(el);
+    });
+  }
+
+  var btn = document.querySelector('.menu-btn'), menu = document.getElementById('mobile-menu');
+  function setMenu(open){
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.querySelector('span').textContent = open ? 'Close' : 'Menu';
+    menu.classList.toggle('open', open);
+    if (open) menu.removeAttribute('inert'); else menu.setAttribute('inert', '');
+    document.body.classList.toggle('menu-open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open){ var a = menu.querySelector('a'); if (a) a.focus(); }
+  }
+  if (btn && menu){
+    btn.addEventListener('click', function(){ setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')){ setMenu(false); btn.focus(); } });
+    menu.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+  }
+
+  function setHdr(){ if (hdr) document.documentElement.style.setProperty('--hdr', hdr.offsetHeight + 'px'); }
+  function logoSize(){ if (hdr){ hdr.classList.toggle('small', window.scrollY > 40); setHdr(); } }
+  window.addEventListener('scroll', logoSize, {passive:true}); window.addEventListener('resize', setHdr); logoSize();
+  if (hdr) hdr.addEventListener('transitionend', setHdr, true);
+
+  headerTheme();
+
+  function initLenis(){ if (reduce || !window.Lenis) return;
+    try {
+      var lenis = new window.Lenis({ duration: 1.05, smoothWheel: true, smoothTouch: false, touchMultiplier: 1.6, wheelMultiplier: 1 }); window.__lenis = lenis;
+      (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
+      document.addEventListener('click', function(e){
+        var a = e.target.closest && e.target.closest('a[href^="#"]');
+        if (!a) return; var id = a.getAttribute('href'); if (id.length < 2) return;
+        var t = document.querySelector(id); if (!t) return;
+        e.preventDefault(); lenis.scrollTo(t, { offset: -((hdr ? hdr.offsetHeight : 90) + 16) });
+      });
+    } catch(err){}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initLenis); else initLenis();
+
+  document.querySelectorAll('canvas.stars').forEach(function(cv){
+    var ctx = cv.getContext('2d'); if (!ctx) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, stars = [], vis = true;
+    var tints = ['255,241,222','255,203,142','244,121,30','255,232,206','255,255,255'];
+    function rnd(seed){ return function(){ seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
+    function build(){
+      W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+      var r = rnd(7919), n = Math.round(W * H / 1700); stars = [];
+      for (var i = 0; i < n; i++){
+        var m = Math.pow(r(), 6);
+        var y = r() * H;
+        var fade = Math.max(0, 1 - y / (H * 0.95));
+        stars.push({ x: r() * W, y: y, size: 0.25 + m * 1.5, a: (0.14 + m * 0.7) * (0.35 + 0.65 * fade),
+          c: tints[Math.floor(r() * (m > .3 ? tints.length : 3))], tw: m > .25 && r() < .5, ph: r() * 6.28, sp: .4 + r() * .8 });
+      }
+    }
+    function draw(t){
+      ctx.clearRect(0,0,W,H);
+      for (var i = 0; i < stars.length; i++){
+        var s = stars[i], a = s.a;
+        if (s.tw && !reduce) a *= 0.82 + 0.18 * Math.sin(s.ph + (t || 0) / 1000 * s.sp);
+        if (s.size > 1.9){
+          var g = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.size * 3.2);
+          g.addColorStop(0, 'rgba(' + s.c + ',' + (a * .5) + ')'); g.addColorStop(1, 'rgba(' + s.c + ',0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(s.x, s.y, s.size * 3.2, 0, 6.283); ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(' + s.c + ',' + a + ')';
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.size, 0, 6.283); ctx.fill();
+      }
+      if (!reduce && vis) requestAnimationFrame(draw);
+    }
+    build(); draw(0);
+    window.addEventListener('resize', function(){ build(); if (reduce) draw(0); });
+    if (!reduce && 'IntersectionObserver' in window) new IntersectionObserver(function(en){ var was = vis; vis = en[0].isIntersecting; if (vis && !was) requestAnimationFrame(draw); }).observe(cv);
+  });
+})();
+
+</script>
+</body>
+</html>
